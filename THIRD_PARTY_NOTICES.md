@@ -4,7 +4,7 @@ The root LICENSE covers FeiXiaoStudio-authored contributions only. Existing thir
 
 ## Glass Armor upstream
 
-Original author: GayCookie. Copyright (C) 2021-2023 GayCookie <contact@gaycookie.dev>. Upstream: https://gitlab.com/gaycookie/glass-armor. Original upstream license: WTFPL v2, verified from https://gitlab.com/gaycookie/glass-armor/-/raw/main/LICENSE on 2026-10-15 and preserved verbatim in THIRD_PARTY_LICENSES/Glass-Armor-upstream-WTFPL.txt. Project listing: https://modrinth.com/mod/glass-armor. FeiXiaoStudio port/modifications: All Rights Reserved; this restriction applies to those additions, not the upstream work.
+Original author: GayCookie. Copyright (C) 2021-2023 GayCookie <contact@gaycookie.dev>. Upstream: https://gitlab.com/gaycookie/glass-armor. Original upstream license: WTFPL v2, verified from https://gitlab.com/gaycookie/glass-armor/-/raw/main/LICENSE on 2026-10-15 and preserved verbatim in THIRD_PARTY_LICENSES/Glass-Armor-upstream-WTFPL.txt. Project listing: https://modrinth.com/mod/glass-armor. FeiXiaoStudio port/modifications are covered by the studio license. The upstream grant is unchanged.
 
 ## Gradle wrapper
 
