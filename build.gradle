@@ -90,10 +90,13 @@ publishing {
 	}
 }
 
-// Package the license scope and attribution with the mod.
-tasks.named('jar', Jar) {
-    from('LICENSE-SCOPE.md') { into 'META-INF/Glass-Armor-Updated' }
-    from('ASSET-LICENSE.txt') { into 'META-INF/Glass-Armor-Updated' }
-    from('THIRD_PARTY_NOTICES.md') { into 'META-INF/Glass-Armor-Updated' }
-    from('THIRD_PARTY_LICENSES') { into 'META-INF/Glass-Armor-Updated/THIRD_PARTY_LICENSES' }
+// Keep relative links valid in both the installable mod and the sources archive.
+['jar', 'sourcesJar'].each { archiveTask ->
+    tasks.named(archiveTask, Jar) {
+        from('LICENSE') { into 'META-INF/Glass-Armor-Updated' }
+        from('ASSET-LICENSE.txt') { into 'META-INF/Glass-Armor-Updated' }
+        from('LICENSE-SCOPE.md') { into 'META-INF/Glass-Armor-Updated' }
+        from('THIRD_PARTY_NOTICES.md') { into 'META-INF/Glass-Armor-Updated' }
+        from('THIRD_PARTY_LICENSES') { into 'META-INF/Glass-Armor-Updated/THIRD_PARTY_LICENSES' }
+    }
 }
